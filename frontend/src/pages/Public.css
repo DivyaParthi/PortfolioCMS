@@ -1,0 +1,30 @@
+.public-page {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+
+.public-page h1 {
+  margin-bottom: 10px;
+}
+
+.home-links a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.08);
+}
+
+.card a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+}
